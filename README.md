@@ -1,17 +1,3 @@
-# Metadatos del Repositorio (GitHub)
-
-* **Repository Name:** `pcc-gef-protocolo-calibracion-conversacional`
-* **About:** Especificación funcional y arquitectura de sistemas para reducir el retrabajo operativo, gestionar estado vivo y evitar fallas heredadas de contexto en interacciones prolongadas con Modelos de Lenguaje (LLMs).
-* **Topics:** `systems-architecture`, `process-engineering`, `context-management`, `llm-orchestration`, `state-management`, `operational-governance`, `ai-workflows`, `conversational-ai`, `technical-specification`, `espanol`
-* **Commit Message:** `feat(docs): publicar especificación funcional y arquitectura del protocolo PCC-GEF v1.0`
-* **Estructura sugerida de archivos:**
-  * `README.md` (contenido principal de abajo)
-  * `docs/Especificacion_de_Arquitectura_PCC-GEF.pdf` (documento original)
-  * `schemas/functional_state.schema.json` (esquema JSON de estado vivo)
-  * `LICENSE` (recomendado: `CERN-OHL-S-2.0` o `CC-BY-4.0`)
-
----
-
 # Protocolo de Calibración Conversacional y Gestión de Estado Funcional (PCC-GEF)
 
 * **Versión:** 1.0
